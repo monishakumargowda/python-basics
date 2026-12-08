@@ -1,3 +1,4 @@
+-- Create Student Table
 CREATE TABLE Students (
     id INT,
     name VARCHAR(50),
